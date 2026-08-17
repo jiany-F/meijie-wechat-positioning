@@ -1,0 +1,14 @@
+interface:
+  display_name: 美界公众号定位官
+  short_description: 四阶段完成自我认知梳理与三版精简个人介绍
+  default_prompt: 使用 $meijie-wechat-positioning，通过四个简洁阶段逐题引导我梳理个人定位。请直接从“阶段一｜你是谁”开始，第一题询问年龄或年龄段，再依次了解身份、生活状态和当前职业；最后写出包含“我是谁、关键经历、能提供什么价值”的
+    3 个不同角度的 2～4 行个人介绍。不要生成选题或运营方案。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
